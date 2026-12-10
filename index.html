@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050507">
+  <meta name="description" content="Рух — платформа маленьких щоденних кроків до великих цілей.">
+  <title>Рух — щодня трохи ближче</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="auth" class="auth-screen" hidden></div>
+  <div id="app" class="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Рух — головна"><span class="brand-mark">р.</span><span>Рух<span class="brand-dot">.</span></span></a>
+      <nav class="side-nav" aria-label="Головна навігація">
+        <button data-view="today" class="nav-item active"><span>◷</span>Сьогодні</button>
+        <button data-view="feed" class="nav-item"><span>✦</span>Стрічка</button>
+        <button data-view="goals" class="nav-item"><span>◎</span>Цілі</button>
+        <button data-view="progress" class="nav-item"><span>▥</span>Прогрес</button>
+        <button data-view="profile" class="nav-item"><span>◉</span>Профіль</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mini-coach"><span class="coach-spark">✳</span><p>Маленький крок — це теж рух.</p><small>Твій коуч поруч</small></div>
+        <button class="user-chip" data-view="profile"><span class="avatar">Е</span><span><b id="side-name">Емілю</b><small>Мій профіль</small></span><span class="chevron">›</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">р.</span> Рух<span class="brand-dot">.</span></div>
+        <div class="topbar-date" id="date-label"></div>
+        <button class="feedback-link" data-action="feedback">Відгук</button>
+        <button class="top-avatar" data-view="profile" aria-label="Профіль">Е</button>
+      </header>
+      <section class="content-wrap">
+        <div id="view" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <aside class="right-rail">
+      <div class="rail-card coach-card">
+        <div class="rail-heading"><span class="coach-spark">✳</span><span>Твій коуч</span><span class="online-dot"></span></div>
+        <h3>Не потрібно ідеально.<br>Потрібно продовжити.</h3>
+        <p>Навіть 5 хвилин сьогодні — це більше, ніж нуль.</p>
+        <button class="button button-outline button-full" data-view="coach">Написати коучу <span>→</span></button>
+      </div>
+      <div class="rail-card week-card">
+        <div class="rail-heading"><span>Цей тиждень</span><span class="muted" id="week-count">0/7</span></div>
+        <div class="week-dots" id="week-dots"></div>
+        <small class="muted">Кожен крок має значення</small>
+      </div>
+      <div class="rail-quote">«Великі справи складаються з маленьких щоденних дій».</div>
+    </aside>
+
+    <nav class="mobile-nav" aria-label="Навігація">
+      <button data-view="today" class="active"><span>◷</span><small>Сьогодні</small></button>
+      <button data-view="feed"><span>✦</span><small>Стрічка</small></button>
+      <button data-view="coach"><span>✳</span><small>Коуч</small></button>
+      <button data-view="goals"><span>◎</span><small>Цілі</small></button>
+      <button data-view="profile"><span>◉</span><small>Профіль</small></button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="modal" class="modal"><div id="modal-content"></div></dialog>
+  <noscript>Для роботи застосунку потрібен JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

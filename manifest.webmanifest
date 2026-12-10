@@ -1,0 +1,17 @@
+{
+  "name": "Рух — платформа щоденних кроків",
+  "short_name": "Рух",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "description": "Щодня трохи ближче до своїх цілей.",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
